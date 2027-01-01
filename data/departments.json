@@ -1,0 +1,50 @@
+[
+  {
+    "_id": {
+      "$oid": "3af4de68adaaf9bf48ddde9d"
+    },
+    "name": "Cardiology",
+    "floor": 1,
+    "phone": "+7 700 000 53 53"
+  },
+  {
+    "_id": {
+      "$oid": "5deafcfcaa9a4906219fcaad"
+    },
+    "name": "Therapy",
+    "floor": 1,
+    "phone": "+7 700 000 71 41"
+  },
+  {
+    "_id": {
+      "$oid": "5dabfbaedbfc6adb06827cb4"
+    },
+    "name": "Neurology",
+    "floor": 2,
+    "phone": "+7 700 000 61 92"
+  },
+  {
+    "_id": {
+      "$oid": "8eb9c0d8ae39b616be34950d"
+    },
+    "name": "Dermatology",
+    "floor": 2,
+    "phone": "+7 700 000 35 58"
+  },
+  {
+    "_id": {
+      "$oid": "74a931eecef19fdbf2ef5dd2"
+    },
+    "name": "Pediatrics",
+    "floor": 3,
+    "phone": "+7 700 000 42 60"
+  },
+  {
+    "_id": {
+      "$oid": "4fecc44d1a8aeabc227e3f72"
+    },
+    "name": "Orthopedics",
+    "floor": 3,
+    "phone": "+7 700 000 61 57"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "name": "clinic-appointments",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clinic appointment system on MongoDB, Midterm project (synthetic data)",
+  "scripts": {
+    "generate": "node data/generate.mjs",
+    "start": "node app/clinic.js"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "mongodb": "^8.0.0"
+  }
+}

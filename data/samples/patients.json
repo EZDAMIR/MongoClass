@@ -1,0 +1,23 @@
+{
+  "_id": { "$oid": "6782a1f04c1d2e3f4a5b6a11" },
+  "fullName": "Aigerim Sadykova",
+  "phone": "+7 700 000 01 42",
+  "birthDate": { "$date": "1968-03-22T00:00:00Z" },
+  "allergies": ["Penicillin"],
+  "emergencyContact": {
+    "fullName": "Timur Sadykov", "phone": "+7 700 000 01 43", "relation": "child"
+  },
+  "recentVisits": [
+    {
+      "appointmentId": { "$oid": "6782a1f04c1d2e3f4a5b6bf4" },
+      "startAt": { "$date": "2026-12-14T05:00:00Z" }, "doctorName": "Yerlan Omarov",
+      "diagnosis": "Arterial hypertension"
+    },
+    {
+      "appointmentId": { "$oid": "6782a1f04c1d2e3f4a5b6b8a" },
+      "startAt": { "$date": "2026-09-07T06:40:00Z" }, "doctorName": "Dana Akhmetova",
+      "diagnosis": "Acute bronchitis"
+    }
+  ],
+  "visitCount": 2
+}

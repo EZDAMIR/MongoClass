@@ -1,0 +1,6 @@
+{
+  "_id": { "$oid": "6782a1f04c1d2e3f4a5b6e03" },
+  "name": "Cardiology",
+  "floor": 3,
+  "phone": "+7 700 000 03 00"
+}

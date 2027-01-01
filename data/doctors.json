@@ -1,0 +1,986 @@
+[
+  {
+    "_id": {
+      "$oid": "df3d1b4f3fd60eb2fb8bad05"
+    },
+    "fullName": "Dana Sadykova",
+    "specialty": "Cardiology",
+    "department": {
+      "_id": {
+        "$oid": "3af4de68adaaf9bf48ddde9d"
+      },
+      "name": "Cardiology"
+    },
+    "experienceYears": 25,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "bbd5ffcd49a4b9abe8a5e422"
+    },
+    "fullName": "Dinara Akhmetova",
+    "specialty": "Therapy",
+    "department": {
+      "_id": {
+        "$oid": "5deafcfcaa9a4906219fcaad"
+      },
+      "name": "Therapy"
+    },
+    "experienceYears": 26,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "16:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "9ac1aff2a7ff55ee9a6fda6f"
+    },
+    "fullName": "Aruzhan Sadykova",
+    "specialty": "Neurology",
+    "department": {
+      "_id": {
+        "$oid": "5dabfbaedbfc6adb06827cb4"
+      },
+      "name": "Neurology"
+    },
+    "experienceYears": 3,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "16:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "f2446f0e9bd55ccdc9ee61fa"
+    },
+    "fullName": "Nurlan Zhumabayev",
+    "specialty": "Dermatology",
+    "department": {
+      "_id": {
+        "$oid": "8eb9c0d8ae39b616be34950d"
+      },
+      "name": "Dermatology"
+    },
+    "experienceYears": 14,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "5db149a50a4efe5e585efe16"
+    },
+    "fullName": "Nurlan Abdrakhmanov",
+    "specialty": "Pediatrics",
+    "department": {
+      "_id": {
+        "$oid": "74a931eecef19fdbf2ef5dd2"
+      },
+      "name": "Pediatrics"
+    },
+    "experienceYears": 4,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "16:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "acf6da2bc3214ec7b2d9ebdf"
+    },
+    "fullName": "Sanzhar Sadykov",
+    "specialty": "Orthopedics",
+    "department": {
+      "_id": {
+        "$oid": "4fecc44d1a8aeabc227e3f72"
+      },
+      "name": "Orthopedics"
+    },
+    "experienceYears": 15,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "cbdc0b89b58e92efc47cb1de"
+    },
+    "fullName": "Kamila Omarova",
+    "specialty": "Cardiology",
+    "department": {
+      "_id": {
+        "$oid": "3af4de68adaaf9bf48ddde9d"
+      },
+      "name": "Cardiology"
+    },
+    "experienceYears": 19,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "ec75be0a6d6de00e3e19ab5e"
+    },
+    "fullName": "Sanzhar Kenzhebekov",
+    "specialty": "Therapy",
+    "department": {
+      "_id": {
+        "$oid": "5deafcfcaa9a4906219fcaad"
+      },
+      "name": "Therapy"
+    },
+    "experienceYears": 5,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "beb9357ef5feb37ac6ed967b"
+    },
+    "fullName": "Askar Omarov",
+    "specialty": "Neurology",
+    "department": {
+      "_id": {
+        "$oid": "5dabfbaedbfc6adb06827cb4"
+      },
+      "name": "Neurology"
+    },
+    "experienceYears": 10,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "bade5dd2d8b36a36d15c8096"
+    },
+    "fullName": "Aruzhan Nurpeisova",
+    "specialty": "Dermatology",
+    "department": {
+      "_id": {
+        "$oid": "8eb9c0d8ae39b616be34950d"
+      },
+      "name": "Dermatology"
+    },
+    "experienceYears": 8,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "b5bc4da45e2b966199c1af3d"
+    },
+    "fullName": "Sanzhar Seitkali",
+    "specialty": "Pediatrics",
+    "department": {
+      "_id": {
+        "$oid": "74a931eecef19fdbf2ef5dd2"
+      },
+      "name": "Pediatrics"
+    },
+    "experienceYears": 14,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "16:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "a98d1769de62cdd7b8b56f8d"
+    },
+    "fullName": "Daniyar Seitkali",
+    "specialty": "Orthopedics",
+    "department": {
+      "_id": {
+        "$oid": "4fecc44d1a8aeabc227e3f72"
+      },
+      "name": "Orthopedics"
+    },
+    "experienceYears": 20,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "16:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "a5bc304cf165babec7e73b22"
+    },
+    "fullName": "Daniyar Zhumabayev",
+    "specialty": "Cardiology",
+    "department": {
+      "_id": {
+        "$oid": "3af4de68adaaf9bf48ddde9d"
+      },
+      "name": "Cardiology"
+    },
+    "experienceYears": 28,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "7fbc8b3b221531aa5cffd48e"
+    },
+    "fullName": "Dinara Iskakova",
+    "specialty": "Therapy",
+    "department": {
+      "_id": {
+        "$oid": "5deafcfcaa9a4906219fcaad"
+      },
+      "name": "Therapy"
+    },
+    "experienceYears": 25,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "52ee7aa695fd24483fad83f7"
+    },
+    "fullName": "Aruzhan Tulegenova",
+    "specialty": "Neurology",
+    "department": {
+      "_id": {
+        "$oid": "5dabfbaedbfc6adb06827cb4"
+      },
+      "name": "Neurology"
+    },
+    "experienceYears": 1,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "c1beb9ae2decbe6bbeed315e"
+    },
+    "fullName": "Marat Serikov",
+    "specialty": "Dermatology",
+    "department": {
+      "_id": {
+        "$oid": "8eb9c0d8ae39b616be34950d"
+      },
+      "name": "Dermatology"
+    },
+    "experienceYears": 22,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "16:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "cfd28fdad2afd68c1eee73f3"
+    },
+    "fullName": "Askar Bekturov",
+    "specialty": "Pediatrics",
+    "department": {
+      "_id": {
+        "$oid": "74a931eecef19fdbf2ef5dd2"
+      },
+      "name": "Pediatrics"
+    },
+    "experienceYears": 34,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "7a4f9a294deebaf1f7ab4c9a"
+    },
+    "fullName": "Aliya Seitkali",
+    "specialty": "Orthopedics",
+    "department": {
+      "_id": {
+        "$oid": "4fecc44d1a8aeabc227e3f72"
+      },
+      "name": "Orthopedics"
+    },
+    "experienceYears": 9,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "16:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "d326b9cce6fa09aba864dbd2"
+    },
+    "fullName": "Kamila Mukhamedova",
+    "specialty": "Cardiology",
+    "department": {
+      "_id": {
+        "$oid": "3af4de68adaaf9bf48ddde9d"
+      },
+      "name": "Cardiology"
+    },
+    "experienceYears": 34,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "16:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "dfcacdbd3ff5cf74ccf0cada"
+    },
+    "fullName": "Gulnara Kenzhebekova",
+    "specialty": "Therapy",
+    "department": {
+      "_id": {
+        "$oid": "5deafcfcaa9a4906219fcaad"
+      },
+      "name": "Therapy"
+    },
+    "experienceYears": 2,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "e7938fcb7fb9eb0f280daecd"
+    },
+    "fullName": "Kamila Akhmetova",
+    "specialty": "Neurology",
+    "department": {
+      "_id": {
+        "$oid": "5dabfbaedbfc6adb06827cb4"
+      },
+      "name": "Neurology"
+    },
+    "experienceYears": 5,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "dd1032202f6e40cccd64dff8"
+    },
+    "fullName": "Sanzhar Ospanov",
+    "specialty": "Dermatology",
+    "department": {
+      "_id": {
+        "$oid": "8eb9c0d8ae39b616be34950d"
+      },
+      "name": "Dermatology"
+    },
+    "experienceYears": 2,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "16:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "cf6f39186c7afb640d1ae7bf"
+    },
+    "fullName": "Gulnara Sadykova",
+    "specialty": "Pediatrics",
+    "department": {
+      "_id": {
+        "$oid": "74a931eecef19fdbf2ef5dd2"
+      },
+      "name": "Pediatrics"
+    },
+    "experienceYears": 22,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "fa9b1f0bafb1c1da4df1eaaf"
+    },
+    "fullName": "Aruzhan Kaliyeva",
+    "specialty": "Orthopedics",
+    "department": {
+      "_id": {
+        "$oid": "4fecc44d1a8aeabc227e3f72"
+      },
+      "name": "Orthopedics"
+    },
+    "experienceYears": 33,
+    "workingHours": [
+      {
+        "day": 1,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 2,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 3,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 4,
+        "from": "09:00",
+        "to": "18:00"
+      },
+      {
+        "day": 5,
+        "from": "09:00",
+        "to": "18:00"
+      }
+    ]
+  }
+]

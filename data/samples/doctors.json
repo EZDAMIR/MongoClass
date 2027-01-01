@@ -1,0 +1,14 @@
+{
+  "_id": { "$oid": "6782a1f04c1d2e3f4a5b6d07" },
+  "fullName": "Yerlan Omarov",
+  "specialty": "Cardiology",
+  "department": { "_id": { "$oid": "6782a1f04c1d2e3f4a5b6e03" }, "name": "Cardiology" },
+  "experienceYears": 14,
+  "workingHours": [
+    { "day": 1, "from": "09:00", "to": "18:00" },
+    { "day": 2, "from": "09:00", "to": "18:00" },
+    { "day": 3, "from": "09:00", "to": "18:00" },
+    { "day": 4, "from": "09:00", "to": "18:00" },
+    { "day": 5, "from": "09:00", "to": "16:00" }
+  ]
+}

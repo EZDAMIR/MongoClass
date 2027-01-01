@@ -1,0 +1,14 @@
+{
+  "_id": { "$oid": "6782a1f04c1d2e3f4a5b6f21" },
+  "appointmentId": { "$oid": "6782a1f04c1d2e3f4a5b6bf4" },
+  "patient": {
+    "_id": { "$oid": "6782a1f04c1d2e3f4a5b6a11" }, "fullName": "Aigerim Sadykova"
+  },
+  "status": "active",
+  "issuedAt": { "$date": "2026-12-14T05:15:00Z" },
+  "endsAt": { "$date": "2027-03-14T05:15:00Z" },
+  "items": [
+    { "name": "Amlodipine", "dose": "5 mg", "timesPerDay": 1, "days": 90 },
+    { "name": "Indapamide", "dose": "1.5 mg", "timesPerDay": 1, "days": 30 }
+  ]
+}

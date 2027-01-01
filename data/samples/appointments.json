@@ -1,0 +1,17 @@
+{
+  "_id": { "$oid": "6782a1f04c1d2e3f4a5b6c01" },
+  "patient": {
+    "_id": { "$oid": "6782a1f04c1d2e3f4a5b6a11" }, "fullName": "Aigerim Sadykova",
+    "phone": "+7 700 000 01 42"
+  },
+  "doctor": {
+    "_id": { "$oid": "6782a1f04c1d2e3f4a5b6d07" }, "fullName": "Yerlan Omarov",
+    "specialty": "Cardiology"
+  },
+  "department": { "_id": { "$oid": "6782a1f04c1d2e3f4a5b6e03" }, "name": "Cardiology" },
+  "startAt": { "$date": "2027-01-11T04:20:00Z" },
+  "durationMin": 20,
+  "status": "booked",
+  "reason": "Follow-up after ECG",
+  "createdAt": { "$date": "2027-01-04T09:12:00Z" }
+}
